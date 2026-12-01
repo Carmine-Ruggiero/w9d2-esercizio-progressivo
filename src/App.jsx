@@ -9,6 +9,7 @@ import Header from './components/fixedComponents/Header';
 import UsersList from './components/UsersList';
 import Counter from './components/Counter';
 import Lamp from './components/Lamp';
+import Catalog from './components/Catalog';
 
 function App() {
 	return (
@@ -31,6 +32,7 @@ function App() {
 						<UsersList />
 					</Col>
 				</Row>
+				<Catalog />
 				<Row className='g-4 my-2'>
 					<Col lg={6}>
 						<Counter />

@@ -8,9 +8,9 @@ class Counter extends Component {
 		this.setState((prevCount) => ({ count: prevCount.count + 1 }));
 	};
 
-    reset = () => {
-        this.setState((prevCount) => ({count: 0}));
-    }
+	reset = () => {
+		this.setState({ count: 0 });
+	};
 
 	render() {
 		return (
@@ -19,7 +19,7 @@ class Counter extends Component {
 				<Button className='me-2' onClick={this.increment}>
 					Aumenta
 				</Button>
-                <Button className='me-2' onClick={this.reset}>
+				<Button className='me-2' onClick={this.reset}>
 					Azzera
 				</Button>
 			</div>
