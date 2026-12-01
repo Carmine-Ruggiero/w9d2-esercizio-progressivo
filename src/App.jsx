@@ -6,6 +6,9 @@ import { Container, Row, Col } from 'react-bootstrap';
 import Regards from './components/Regards';
 import Footer from './components/fixedComponents/Footer';
 import Header from './components/fixedComponents/Header';
+import UsersList from './components/UsersList';
+import Counter from './components/Counter';
+import Lamp from './components/Lamp';
 
 function App() {
 	return (
@@ -21,6 +24,19 @@ function App() {
 					</Col>
 					<Col md={6}>
 						<Regards />
+					</Col>
+				</Row>
+				<Row className='mt-2'>
+					<Col>
+						<UsersList />
+					</Col>
+				</Row>
+				<Row className='g-4 my-2'>
+					<Col lg={6}>
+						<Counter />
+					</Col>
+					<Col lg={6}>
+						<Lamp />
 					</Col>
 				</Row>
 			</Container>
